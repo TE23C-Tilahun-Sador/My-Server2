@@ -1,0 +1,28 @@
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\appsettings.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\My Server.staticwebassets.endpoints.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\My Server.exe
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\My Server.deps.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\My Server.runtimeconfig.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\My Server.dll
+C:\Users\sador.tilahun\Documents\My Server\My Server\bin\Debug\net10.0\My Server.pdb
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.AssemblyInfoInputs.cache
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.AssemblyInfo.cs
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.csproj.CoreCompileInputs.cache
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\scopedcss\bundle\My Server.styles.css
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.dll
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\refint\My Server.dll
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.pdb
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\My Server.genruntimeconfig.cache
+C:\Users\sador.tilahun\Documents\My Server\My Server\obj\Debug\net10.0\ref\My Server.dll
